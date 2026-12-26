@@ -46,7 +46,8 @@ nproc
 echo ""
 echo "Top Processes:"
 ps aux --sort=-%cpu | head -n 6
-
+echo ""
+echo "DevOps Training - Lesson 01"
 echo ""
 echo "================================="
 echo "          REPORT END"
